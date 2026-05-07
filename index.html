@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Instagram Follow-Back Checker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Instagram Follow‑Back Checker</h1>
+    <p>
+      Paste the <strong>full content</strong> of your <code>Followers.txt</code> and <code>Following.txt</code> below
+      (including the "Followers:" / "Following:" headers).<br>
+      The tool will extract only valid usernames, ignore profile‑pic lines, separators, and display names,
+      then show who you follow that doesn't follow you back.
+    </p>
+
+    <div class="lists">
+      <div class="list-box">
+        <label for="followersInput">📁 Followers (copy‑paste entire file)</label>
+        <textarea id="followersInput" placeholder="Paste Followers.txt here..."></textarea>
+      </div>
+      <div class="list-box">
+        <label for="followingInput">📁 Following (copy‑paste entire file)</label>
+        <textarea id="followingInput" placeholder="Paste Following.txt here..."></textarea>
+      </div>
+    </div>
+
+    <button onclick="processLists()">🔍 Compare Lists</button>
+
+    <div class="result-area">
+      <label>🚫 Not following you back:</label>
+      <div id="result">(results will appear here)</div>
+    </div>
+  </div>
+</body>
+</html>
