@@ -5,34 +5,45 @@
   <title>Instagram Follow-Back Checker</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
-  <div class="container">
-    <h1>Instagram Follow‑Back Checker</h1>
+  <div class="main-container">
+    <div class="header">
+      <h1>Instagram Follow-Back Checker</h1>
+      <i class="fa-brands fa-instagram"></i>
+    </div>    
     <p>
       Paste the <strong>full content</strong> of your <code>Followers.txt</code> and <code>Following.txt</code> below
-      (including the "Followers:" / "Following:" headers).<br>
-      The tool will extract only valid usernames, ignore profile‑pic lines, separators, and display names,
+      (including the "Followers:" / "Following:" headers).
+    </p>
+    <p>
+      The program will extract only valid usernames, ignore profile-pic lines, separators, and display names,
       then show who you follow that doesn't follow you back.
     </p>
 
     <div class="lists">
+      <!-- followers list -->
       <div class="list-box">
-        <label for="followersInput">📁 Followers (copy‑paste entire file)</label>
-        <textarea id="followersInput" placeholder="Paste Followers.txt here..."></textarea>
+        <label for="followersInput">📁 Followers </label>
+        <textarea id="followersInput" placeholder="People who follow you"></textarea>
       </div>
+
+      <!-- following list -->
       <div class="list-box">
-        <label for="followingInput">📁 Following (copy‑paste entire file)</label>
-        <textarea id="followingInput" placeholder="Paste Following.txt here..."></textarea>
+        <label for="followingInput">📁 Following </label>
+        <textarea id="followingInput" placeholder="People you follow"></textarea>
       </div>
     </div>
 
+    <!-- compare button -->
     <button onclick="processLists()">🔍 Compare Lists</button>
 
+    <!-- result area -->
     <div class="result-area">
       <label>🚫 Not following you back:</label>
-      <div id="result">(results will appear here)</div>
+      <div id="result"></div>
     </div>
   </div>
 </body>

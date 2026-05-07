@@ -1,79 +1,126 @@
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: #fafafa;
-      color: #262626;
-      margin: 0;
-      padding: 2rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-    .container {
-      max-width: 800px;
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-    }
-    .lists {
-      display: flex;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-    .list-box {
-      flex: 1;
-      min-width: 280px;
-      display: flex;
-      flex-direction: column;
-    }
-    label {
-      font-weight: 600;
-      margin-bottom: 0.5rem;
-    }
-    textarea {
-      flex: 1;
-      min-height: 250px;
-      padding: 0.75rem;
-      font-size: 0.9rem;
-      border: 1px solid #dbdbdb;
-      border-radius: 8px;
-      resize: vertical;
-      font-family: monospace;
-    }
-    button {
-      background: #0095f6;
-      color: white;
-      border: none;
-      padding: 0.75rem 1.5rem;
-      font-size: 1rem;
-      border-radius: 8px;
-      cursor: pointer;
-      font-weight: 600;
-      letter-spacing: 0.3px;
-      transition: background 0.2s;
-    }
-    button:hover {
-      background: #1877f2;
-    }
-    .result-area {
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-    #result {
-      background: #f0f0f0;
-      border: 1px solid #dbdbdb;
-      border-radius: 8px;
-      padding: 1rem;
-      min-height: 120px;
-      white-space: pre-wrap;
-      font-family: monospace;
-      font-size: 0.9rem;
-    }
-    .copy-btn {
-      align-self: flex-start;
-      background: #262626;
-    }
-    .copy-btn:hover {
-      background: #404040;
-    }
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+	--primary-hover: #e72828;
+	--primary-color: #d11f1f;
+	--background-color: #131313;
+	--text-color: #fcfcfc;
+	--border-color: #dbdbdb;
+	--result-bg: #f0f0f0;
+}
+
+body {
+	font-family: 'Poppins', Arial, sans-serif;
+	background: var(--background-color);
+	color: var(--text-color);
+	margin: 0;
+	padding: 2rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+p {
+    margin-bottom: 0.4rem;
+}
+
+.main-container {
+	max-width: 800px;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+	font-size: 1rem;
+    justify-content: center;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+i.fa-instagram {
+	color: #bc1888;
+
+	background-image: linear-gradient(
+		45deg,
+		#f09433 0%,
+		#e6683c 25%,
+		#dc2743 50%,
+		#cc2366 75%,
+		#bc1888 100%
+	);
+
+	background-clip: text;
+	color: transparent; /* fallback for browsers that don't support -webkit-text-fill-color */
+	font-size: 3rem;
+    font-weight: 700;
+}
+
+.lists {
+	display: flex;
+	gap: 1rem;
+	flex-wrap: wrap;
+}
+
+.list-box {
+	flex: 1;
+	min-width: 280px;
+	display: flex;
+	flex-direction: column;
+}
+
+label {
+	font-weight: 800;
+	margin-bottom: 0.5rem;
+}
+
+textarea {
+	flex: 1;
+	min-height: 250px;
+	padding: 0.75rem;
+	font-size: 0.9rem;
+	border: 1px solid #dbdbdb;
+	border-radius: 8px;
+	resize: vertical;
+	font-family: 'Poppins';
+}
+
+button {
+	background: var(--primary-color);
+	color: var(--text-color);
+	border: none;
+	padding: 0.75rem 1.5rem;
+	font-size: 1rem;
+	border-radius: 8px;
+	cursor: pointer;
+	font-weight: 800;
+	letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+	background: var(--primary-hover);
+	box-shadow: var(--primary-hover) 0px 2px 12px;
+    transform: translateY(-1px);
+}
+
+.result-area {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+#result {
+	background: var(--result-bg);
+	border: 1px solid var(--border-color);
+	border-radius: 8px;
+	padding: 1rem;
+	min-height: 120px;
+	white-space: pre-wrap;
+	font-family: 'Poppins';
+	font-size: 0.9rem;
+    color: var(--background-color);
+}
